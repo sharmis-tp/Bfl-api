@@ -46,3 +46,7 @@ Image URL: https://bflapistorage.blob.core.windows.net/public/db43e36806f74c1a9c
 ```
 
 </output>
+
+## Credits
+
+Original code copyright 2024 Mattt. See [LICENSE.md](LICENSE.md).
